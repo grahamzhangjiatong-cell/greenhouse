@@ -3,8 +3,8 @@
 > 一个结合了生成艺术、物理模拟与浪漫叙事的互动艺术装置。
 > *An interactive art installation blending generative art, physics simulation, and romantic storytelling.*
 
-![Preview Cover](file:///Users/grahamzzz/.gemini/antigravity/brain/df9919c1-1897-451e-9bb8-d9e126174c82/lush_greenhouse_masterpiece_1770740130685.png)
-*(Lush state at peak audio interaction)*
+<img width="1367" height="666" alt="截屏2026-02-11 21 01 17" src="https://github.com/user-attachments/assets/7a658b0c-0ea3-4fd3-b97a-8ed7b8c23d70" />
+
 
 ## ✨ 核心特性 (Key Features)
 
